@@ -1,0 +1,159 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* app.css */
+.page {
+  min-height: 100dvh;
+  width: 100%;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 32px 16px;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 700px;
+  min-width: 400px;
+  margin: 0 auto;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #0b1220;
+  color: inherit;
+  outline: none;
+}
+
+/* untuk input yang lebih kecil (sebelumnya maxWidth: 180) */
+.input--small {
+  max-width: 180px;
+}
+
+.buttonAdd {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #16a34a;
+  background: #16a34a;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hint {
+  opacity: 0.7;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  background: #0b1220;
+  color: inherit;
+  outline: none;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.empty {
+  padding: 16px;
+  text-align: center;
+  border: 1px dashed #374151;
+  border-radius: 12px;
+  opacity: 0.8;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  background: #0b1220;
+}
+
+/* tambahkan class ketika tugas selesai */
+.item.done .title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.badge-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #334155;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.buttonDelete {
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid #ef4444;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
